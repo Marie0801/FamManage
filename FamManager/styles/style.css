@@ -1,0 +1,146 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f9;
+    margin: 0;
+    padding: 0;
+    
+  }
+  header {
+    background-color: #0077cc;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  nav {
+    background-color: #005fa3;
+    padding: 10px;
+    text-align: center;
+  }
+  nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  section {
+    padding: 40px;
+    text-align: center;
+  }
+  .btn {
+    background-color: #0077cc;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+  }
+  .btn:hover {
+    background-color: #005fa3;
+  }
+  footer {
+    background-color: #f1f1f1;
+    color: #444;
+    text-align: center;
+    padding: 15px;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+  }
+
+  
+    form { background: white; padding: 30px; border-radius: 8px; width: 300px; margin: auto; }
+    form input, form select, form button{
+      width: 100%; padding: 10px; margin: 10px 0; border-radius: 5px; border: 1px solid #ccc;
+    
+    }
+     button { background: #0077cc; color: white; border: none; cursor: pointer; }
+   button:hover { background: #005fa3; }
+
+   h2, p {
+    text-align: center;
+   }
+a{
+    text-decoration: none;
+}
+
+body {
+      font-family: Arial, sans-serif;
+      background: #f0f2f5;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #0077cc;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    h2 {
+      margin: 0;
+    }
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .welcome {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .links {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .link-box {
+      background: #e7f0fa;
+      padding: 15px;
+      text-align: center;
+      border-radius: 8px;
+      text-decoration: none;
+      color: #0077cc;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    .link-box:hover {
+      background: #d0e8ff;
+    }
+    .logout {
+      margin-top: 30px;
+      text-align: center;
+    }
+    .logout a {
+      color: red;
+      text-decoration: none;
+    }
+
+    .modal {
+      position: fixed;
+      z-index: 999;
+      left: 0; top: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      display: flex; align-items: center; justify-content: center;
+    }
+  
+    .modal-content {
+      background: white;
+      padding: 20px 30px;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+      max-width: 90%;
+      width: 400px;
+    }
+  
+    .modal-content p {
+      margin-bottom: 20px;
+      font-size: 16px;
+      color: #d00000;
+    }
+  
